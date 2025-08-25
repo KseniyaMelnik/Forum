@@ -95,6 +95,9 @@ export const FilterPostList = () => {
       ) : (
         <PostList posts={filteredPosts} />
       )}
+      {filteredPosts.length === 0 && (
+        <div className={'text-center text-lg'}>This user has no posts yet</div>
+      )}
     </div>
   );
 };

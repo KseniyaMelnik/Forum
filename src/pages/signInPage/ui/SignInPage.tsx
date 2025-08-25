@@ -66,7 +66,7 @@ export const SignInPage = () => {
             type="button"
             aria-label={showPassword ? 'Hide password' : 'Show password'}
             onClick={() => setShowPassword((v) => !v)}
-            className="absolute top-8 right-3 flex items-center rounded-md px-2 text-gray-500 hover:text-gray-800 focus:outline-none"
+            className="absolute top-8 right-3 flex items-center rounded-md px-2 text-gray-500 focus:outline-none"
           >
             {showPassword ? (
               // eye-off
